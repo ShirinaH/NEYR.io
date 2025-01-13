@@ -64,3 +64,19 @@
 #sudoku {
     background-image: url(/Images/sudoku-image-cropped-3.jpeg);
 }
+
+#wordle {
+    background-image: url(/Images/Wordle.png);
+}
+
+#blackjack {
+    background-image: url(/Images/blackjack2.png);
+}
+
+#chess {
+    background-image: url(/Images/chess.png);
+}
+
+#spaceinvaders {
+    background-image: url(/Images/space-invaders.png);
+}
